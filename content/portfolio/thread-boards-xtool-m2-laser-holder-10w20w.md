@@ -10,7 +10,7 @@ image: "/images/uploads/thread-boards-xtool-m2-laser-holder-10w20w-1.jpg"
 gallery:
   - "/images/uploads/thread-boards-xtool-m2-laser-holder-10w20w-1.jpg"
   - "/images/uploads/thread-boards-xtool-m2-laser-holder-10w20w-2.jpg"
-tags: ["3D Printing"]
+tags: ["xTool", "Thread Boards", "3D Printing"]
 platform_links:
   - platform: "printables"
     url: "https://www.printables.com/model/1940808-thread-boards-xtool-m2-laser-holder-10w20w"

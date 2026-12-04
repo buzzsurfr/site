@@ -5,10 +5,12 @@ draft: false
 categories: ["Project Showcase"]
 tags: ["3d-printing", "xtool", "thread-boards"]
 description: "Four Thread Boards holders for my xTool M2 accessories: the CMYK module, the 10W/20W laser module, tools, and CO2 cartridges."
-image: ""
+image: "/images/uploads/xtool-m2-thread-boards-holders-1.jpg"
 ---
 
 I bought the xTool M2 and had to get a bunch of accessories with it. I haven't used it as much as I expected to, and part of that was organizing the new area around it. I put up some Thread Boards on the wall, and now I'm mounting the accessories so they're easy to reach.
+
+![The xTool M2 area with Thread Boards on the wall and the holders mounted](/images/uploads/xtool-m2-thread-boards-holders-2.jpg)
 
 ## What I made
 
