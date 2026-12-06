@@ -27,7 +27,8 @@
           {{- $platform := .platform | lower | replaceRE " " "" -}}
           {{- $slugMap := dict "makerworld" "bambulab" -}}
           {{- $slug := index $slugMap $platform | default $platform -}}
-          <img src="https://cdn.simpleicons.org/{{ $slug }}/ffffff" width="16" height="16" alt="{{ .platform }}">
+          {{- $localIcons := dict "atomm" "/images/icons/atomm.svg" -}}
+          <img src="{{ with index $localIcons $platform }}{{ . }}{{ else }}https://cdn.simpleicons.org/{{ $slug }}/ffffff{{ end }}" width="16" height="16" alt="{{ .platform }}">
         </a>
         {{ end }}
       </div>
