@@ -1,9 +1,9 @@
 ---
 title: "Oil Drain Pan Cap - FloTool 16qt"
-date: 2026-12-18T09:15:00-05:00
+date: 2026-12-18T09:05:00-05:00
 draft: false
 categories: ["3D Printing"]
-project_type: "remake"
+project_type: "design and make"
 status: "finished"
 description: "A replacement cap for a FloTool 16 qt oil drain pan, with a round fluted knob you can turn with oily hands and an inlaid TPU gasket."
 image: "/images/uploads/oil-drain-pan-cap-flotool-16qt-1.jpg"
